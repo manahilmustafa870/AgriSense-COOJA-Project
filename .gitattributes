@@ -1,0 +1,5 @@
+# COOJA XML simulation configurations
+*.csc linguist-language=XML linguist-detectable=false
+
+# Project presentation and documentation
+docs/** linguist-documentation=true
