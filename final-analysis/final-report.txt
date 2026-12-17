@@ -1,0 +1,122 @@
+
+=======================================================
+EXPERIMENT 1
+=======================================================
+Experiment: Experiment 1
+Window start: 01:00
+Window end: 06:00
+Log coverage: OK
+Generated: 40
+Skipped: 0
+Transmitted: 40
+Received: 40
+Lost: 0
+PDR (%): 100.0
+Packet loss (%): 0.0
+Sample delivery (%): 100.0
+Average latency (ms): 24.25
+Minimum latency (ms): 5
+Maximum latency (ms): 45
+Decisions observed: 40
+Correct decisions: 40
+Decision accuracy (%): 100.0
+Decision coverage (%): 100.0
+
+PER-SENSOR PERFORMANCE
+Zone A: Generated=10, TX=10, RX=10, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone B: Generated=10, TX=10, RX=10, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone C: Generated=10, TX=10, RX=10, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone D: Generated=10, TX=10, RX=10, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+
+=======================================================
+EXPERIMENT 2
+=======================================================
+Experiment: Experiment 2
+Window start: 01:00
+Window end: 06:00
+Log coverage: CHECK
+Generated: 40
+Skipped: 0
+Transmitted: 40
+Received: 40
+Lost: 0
+PDR (%): 100.0
+Packet loss (%): 0.0
+Sample delivery (%): 100.0
+Average latency (ms): 24.25
+Minimum latency (ms): 5
+Maximum latency (ms): 45
+Decisions observed: 40
+Correct decisions: 40
+Decision accuracy (%): 100.0
+Decision coverage (%): 100.0
+WARNING: Check measurement window coverage.
+
+PER-SENSOR PERFORMANCE
+Zone A: Generated=10, TX=10, RX=10, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone B: Generated=10, TX=10, RX=10, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone C: Generated=10, TX=10, RX=10, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone D: Generated=10, TX=10, RX=10, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+
+=======================================================
+EXPERIMENT 3
+=======================================================
+Experiment: Experiment 3
+Window start: 01:00
+Window end: 08:55
+Log coverage: OK
+Generated: 64
+Skipped: 13
+Transmitted: 51
+Received: 49
+Lost: 2
+PDR (%): 96.08
+Packet loss (%): 3.92
+Sample delivery (%): 76.56
+Average latency (ms): 25.69
+Minimum latency (ms): 5
+Maximum latency (ms): 70
+Decisions observed: 49
+Correct decisions: 49
+Decision accuracy (%): 100.0
+Decision coverage (%): 100.0
+
+PER-SENSOR PERFORMANCE
+Zone A: Generated=16, TX=16, RX=16, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone B: Generated=16, TX=16, RX=16, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone C: Generated=16, TX=16, RX=16, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone D: Generated=16, TX=3, RX=1, Skipped=13, PDR=33.33%, Sample delivery=6.25%
+
+=======================================================
+EXPERIMENT 4
+=======================================================
+Experiment: Experiment 4
+Window start: 24:28:30
+Window end: 24:35:30
+Log coverage: OK
+Generated: 48
+Skipped: 0
+Transmitted: 48
+Received: 47
+Lost: 1
+PDR (%): 97.92
+Packet loss (%): 2.08
+Sample delivery (%): 97.92
+Average latency (ms): 28.11
+Minimum latency (ms): 5
+Maximum latency (ms): 61
+Decisions observed: 47
+Correct decisions: 47
+Decision accuracy (%): 100.0
+Decision coverage (%): 100.0
+
+PER-SENSOR PERFORMANCE
+Zone A: Generated=14, TX=14, RX=14, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone B: Generated=14, TX=14, RX=14, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone C: Generated=6, TX=6, RX=6, Skipped=0, PDR=100.0%, Sample delivery=100.0%
+Zone D: Generated=14, TX=14, RX=13, Skipped=0, PDR=92.86%, Sample delivery=92.86%
+
+Comparison CSV saved: final-analysis/comparison.csv
+Experiments analyzed: 4/4
+
+AGRISENSE PERFORMANCE ANALYSIS FINISHED

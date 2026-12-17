@@ -1,0 +1,22 @@
+
+===== AGRISENSE BASELINE RESULTS =====
+Measurement window: 60-360 seconds
+Generated readings: 40
+Skipped readings: 0
+Transmitted packets: 40
+Received packets: 40
+Lost packets: 0
+PDR: 100.00%
+Packet loss: 0.00%
+Average latency: 24.25 ms
+Minimum latency: 5.00 ms
+Maximum latency: 45.00 ms
+Decisions observed: 40
+Correct decisions: 40
+Decision accuracy: 100.00%
+
+----- PER SENSOR RESULTS -----
+Zone A: SAMPLE=10, TX=10, RX=10, PDR=100.00%
+Zone B: SAMPLE=10, TX=10, RX=10, PDR=100.00%
+Zone C: SAMPLE=10, TX=10, RX=10, PDR=100.00%
+Zone D: SAMPLE=10, TX=10, RX=10, PDR=100.00%

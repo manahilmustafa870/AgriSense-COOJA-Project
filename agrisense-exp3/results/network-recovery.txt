@@ -1,0 +1,300 @@
+00:00.236	ID:2	[INFO: Main      ] Starting Contiki-NG-release/v5.2
+00:00.236	ID:2	[INFO: Main      ] - Routing: RPL Lite
+00:00.236	ID:2	[INFO: Main      ] - Net: sicslowpan
+00:00.236	ID:2	[INFO: Main      ] - MAC: CSMA
+00:00.236	ID:2	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.236	ID:2	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.236	ID:2	[INFO: Main      ] Node ID: 2
+00:00.236	ID:2	[INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+00:00.236	ID:2	[INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+00:00.236	ID:2	[INFO: AgriSensor] Sensor 2 initialized for Zone A
+00:00.348	ID:4	[INFO: Main      ] Starting Contiki-NG-release/v5.2
+00:00.348	ID:4	[INFO: Main      ] - Routing: RPL Lite
+00:00.348	ID:4	[INFO: Main      ] - Net: sicslowpan
+00:00.348	ID:4	[INFO: Main      ] - MAC: CSMA
+00:00.348	ID:4	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.348	ID:4	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.348	ID:4	[INFO: Main      ] Node ID: 4
+00:00.348	ID:4	[INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+00:00.348	ID:4	[INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+00:00.348	ID:4	[INFO: AgriSensor] Sensor 4 initialized for Zone C
+00:00.382	ID:1	[INFO: Main      ] Starting Contiki-NG-release/v5.2
+00:00.382	ID:1	[INFO: Main      ] - Routing: RPL Lite
+00:00.382	ID:1	[INFO: Main      ] - Net: sicslowpan
+00:00.382	ID:1	[INFO: Main      ] - MAC: CSMA
+00:00.382	ID:1	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.382	ID:1	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.382	ID:1	[INFO: Main      ] Node ID: 1
+00:00.382	ID:1	[INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+00:00.382	ID:1	[INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+00:00.382	ID:1	[INFO: AgriGateway] Zone A - Awaiting first reading
+00:00.382	ID:1	[INFO: AgriGateway] Zone B - Awaiting first reading
+00:00.382	ID:1	[INFO: AgriGateway] Zone C - Awaiting first reading
+00:00.382	ID:1	[INFO: AgriGateway] Zone D - Awaiting first reading
+00:00.382	ID:1	[INFO: AgriGateway] AgriSense Gateway Started
+00:00.382	ID:1	[INFO: AgriGateway] Moisture Threshold: 30%
+00:00.715	ID:5	[INFO: Main      ] Starting Contiki-NG-release/v5.2
+00:00.715	ID:5	[INFO: Main      ] - Routing: RPL Lite
+00:00.715	ID:5	[INFO: Main      ] - Net: sicslowpan
+00:00.715	ID:5	[INFO: Main      ] - MAC: CSMA
+00:00.715	ID:5	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.715	ID:5	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.715	ID:5	[INFO: Main      ] Node ID: 5
+00:00.715	ID:5	[INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+00:00.715	ID:5	[INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+00:00.715	ID:5	[INFO: AgriSensor] Sensor 5 initialized for Zone D
+00:00.899	ID:3	[INFO: Main      ] Starting Contiki-NG-release/v5.2
+00:00.899	ID:3	[INFO: Main      ] - Routing: RPL Lite
+00:00.899	ID:3	[INFO: Main      ] - Net: sicslowpan
+00:00.899	ID:3	[INFO: Main      ] - MAC: CSMA
+00:00.899	ID:3	[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+00:00.899	ID:3	[INFO: Main      ] - 802.15.4 Default channel: 26
+00:00.899	ID:3	[INFO: Main      ] Node ID: 3
+00:00.899	ID:3	[INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+00:00.899	ID:3	[INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+00:00.899	ID:3	[INFO: AgriSensor] Sensor 3 initialized for Zone B
+01:00.236	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=1
+01:00.236	ID:2	[INFO: AgriSensor] TX: 2,1,18
+01:00.264	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=1
+01:00.264	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+01:02.899	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=1
+01:02.899	ID:3	[INFO: AgriSensor] TX: 3,1,45
+01:02.916	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=1
+01:02.916	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+01:04.348	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=1
+01:04.348	ID:4	[INFO: AgriSensor] TX: 4,1,24
+01:04.375	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=1
+01:04.375	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+01:06.715	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=1
+01:06.715	ID:5	[INFO: AgriSensor] TX: 5,1,65
+01:30.237	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=2
+01:30.237	ID:2	[INFO: AgriSensor] TX: 2,2,18
+01:30.272	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=2
+01:30.272	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+01:30.382	ID:1	[INFO: AgriGateway] WARNING: Zone D SENSOR UNAVAILABLE
+01:30.382	ID:1	[INFO: AgriGateway] Zone D - Soil condition UNKNOWN
+01:32.900	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=2
+01:32.900	ID:3	[INFO: AgriSensor] TX: 3,2,45
+01:32.937	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=2
+01:32.937	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+01:34.349	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=2
+01:34.349	ID:4	[INFO: AgriSensor] TX: 4,2,24
+01:34.354	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=2
+01:34.354	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+01:36.716	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=2
+01:36.716	ID:5	[INFO: AgriSensor] TX: 5,2,65
+02:00.238	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=3
+02:00.238	ID:2	[INFO: AgriSensor] TX: 2,3,18
+02:00.265	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=3
+02:00.265	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+02:02.901	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=3
+02:02.901	ID:3	[INFO: AgriSensor] TX: 3,3,45
+02:02.915	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=3
+02:02.915	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+02:04.350	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=3
+02:04.350	ID:4	[INFO: AgriSensor] TX: 4,3,24
+02:04.359	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=3
+02:04.359	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+02:06.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=3
+02:06.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=3 Gateway unreachable
+02:30.239	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=4
+02:30.239	ID:2	[INFO: AgriSensor] TX: 2,4,18
+02:30.251	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=4
+02:30.251	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+02:32.902	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=4
+02:32.902	ID:3	[INFO: AgriSensor] TX: 3,4,45
+02:32.922	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=4
+02:32.922	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+02:34.351	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=4
+02:34.351	ID:4	[INFO: AgriSensor] TX: 4,4,24
+02:34.391	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=4
+02:34.391	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+02:36.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=4
+02:36.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=4 Gateway unreachable
+03:00.240	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=5
+03:00.240	ID:2	[INFO: AgriSensor] TX: 2,5,18
+03:00.254	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=5
+03:00.254	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+03:02.903	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=5
+03:02.903	ID:3	[INFO: AgriSensor] TX: 3,5,45
+03:02.946	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=5
+03:02.946	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+03:04.352	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=5
+03:04.352	ID:4	[INFO: AgriSensor] TX: 4,5,24
+03:04.359	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=5
+03:04.359	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+03:06.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=5
+03:06.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=5 Gateway unreachable
+03:30.241	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=6
+03:30.241	ID:2	[INFO: AgriSensor] TX: 2,6,18
+03:30.260	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=6
+03:30.260	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+03:32.904	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=6
+03:32.904	ID:3	[INFO: AgriSensor] TX: 3,6,45
+03:32.929	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=6
+03:32.929	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+03:34.353	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=6
+03:34.353	ID:4	[INFO: AgriSensor] TX: 4,6,24
+03:34.380	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=6
+03:34.380	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+03:36.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=6
+03:36.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=6 Gateway unreachable
+04:00.242	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=7
+04:00.242	ID:2	[INFO: AgriSensor] TX: 2,7,18
+04:00.260	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=7
+04:00.260	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+04:02.905	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=7
+04:02.905	ID:3	[INFO: AgriSensor] TX: 3,7,45
+04:02.923	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=7
+04:02.923	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+04:04.354	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=7
+04:04.354	ID:4	[INFO: AgriSensor] TX: 4,7,24
+04:04.389	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=7
+04:04.389	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+04:06.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=7
+04:06.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=7 Gateway unreachable
+04:30.243	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=8
+04:30.243	ID:2	[INFO: AgriSensor] TX: 2,8,18
+04:30.266	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=8
+04:30.266	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+04:32.906	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=8
+04:32.906	ID:3	[INFO: AgriSensor] TX: 3,8,45
+04:32.940	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=8
+04:32.940	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+04:34.355	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=8
+04:34.355	ID:4	[INFO: AgriSensor] TX: 4,8,24
+04:34.384	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=8
+04:34.384	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+04:36.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=8
+04:36.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=8 Gateway unreachable
+05:00.244	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=9
+05:00.244	ID:2	[INFO: AgriSensor] TX: 2,9,18
+05:00.253	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=9
+05:00.253	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+05:02.907	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=9
+05:02.907	ID:3	[INFO: AgriSensor] TX: 3,9,45
+05:02.931	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=9
+05:02.931	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+05:04.356	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=9
+05:04.356	ID:4	[INFO: AgriSensor] TX: 4,9,24
+05:04.373	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=9
+05:04.373	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+05:06.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=9
+05:06.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=9 Gateway unreachable
+05:30.245	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=10
+05:30.245	ID:2	[INFO: AgriSensor] TX: 2,10,18
+05:30.268	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=10
+05:30.268	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+05:32.908	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=10
+05:32.908	ID:3	[INFO: AgriSensor] TX: 3,10,45
+05:32.923	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=10
+05:32.923	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+05:34.357	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=10
+05:34.357	ID:4	[INFO: AgriSensor] TX: 4,10,24
+05:34.384	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=10
+05:34.384	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+05:36.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=10
+05:36.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=10 Gateway unreachable
+06:00.246	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=11
+06:00.246	ID:2	[INFO: AgriSensor] TX: 2,11,18
+06:00.287	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=11
+06:00.287	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+06:02.909	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=11
+06:02.909	ID:3	[INFO: AgriSensor] TX: 3,11,45
+06:02.931	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=11
+06:02.931	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+06:04.358	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=11
+06:04.358	ID:4	[INFO: AgriSensor] TX: 4,11,24
+06:04.386	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=11
+06:04.386	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+06:06.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=11
+06:06.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=11 Gateway unreachable
+06:30.247	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=12
+06:30.247	ID:2	[INFO: AgriSensor] TX: 2,12,18
+06:30.291	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=12
+06:30.291	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+06:32.910	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=12
+06:32.910	ID:3	[INFO: AgriSensor] TX: 3,12,45
+06:32.951	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=12
+06:32.951	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+06:34.359	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=12
+06:34.359	ID:4	[INFO: AgriSensor] TX: 4,12,24
+06:34.366	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=12
+06:34.366	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+06:36.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=12
+06:36.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=12 Gateway unreachable
+07:00.248	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=13
+07:00.248	ID:2	[INFO: AgriSensor] TX: 2,13,18
+07:00.279	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=13
+07:00.279	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+07:02.911	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=13
+07:02.911	ID:3	[INFO: AgriSensor] TX: 3,13,45
+07:02.947	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=13
+07:02.947	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+07:04.360	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=13
+07:04.360	ID:4	[INFO: AgriSensor] TX: 4,13,24
+07:04.365	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=13
+07:04.365	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+07:06.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=13
+07:06.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=13 Gateway unreachable
+07:30.249	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=14
+07:30.249	ID:2	[INFO: AgriSensor] TX: 2,14,18
+07:30.257	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=14
+07:30.257	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+07:32.912	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=14
+07:32.912	ID:3	[INFO: AgriSensor] TX: 3,14,45
+07:32.935	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=14
+07:32.935	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+07:34.361	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=14
+07:34.361	ID:4	[INFO: AgriSensor] TX: 4,14,24
+07:34.391	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=14
+07:34.391	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+07:36.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=14
+07:36.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=14 Gateway unreachable
+08:00.250	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=15
+08:00.250	ID:2	[INFO: AgriSensor] TX: 2,15,18
+08:00.278	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=15
+08:00.278	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+08:02.913	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=15
+08:02.913	ID:3	[INFO: AgriSensor] TX: 3,15,45
+08:02.927	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=15
+08:02.927	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+08:04.362	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=15
+08:04.362	ID:4	[INFO: AgriSensor] TX: 4,15,24
+08:04.407	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=15
+08:04.407	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+08:06.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=15
+08:06.717	ID:5	[INFO: AgriSensor] SKIPPED: Zone=D Seq=15 Gateway unreachable
+08:30.251	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=16
+08:30.251	ID:2	[INFO: AgriSensor] TX: 2,16,18
+08:30.292	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=16
+08:30.292	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+08:32.914	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=16
+08:32.914	ID:3	[INFO: AgriSensor] TX: 3,16,45
+08:32.952	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=16
+08:32.952	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+08:34.363	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=16
+08:34.363	ID:4	[INFO: AgriSensor] TX: 4,16,24
+08:34.392	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=16
+08:34.392	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+08:36.717	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=16
+08:36.717	ID:5	[INFO: AgriSensor] TX: 5,16,65
+08:36.787	ID:1	[INFO: AgriGateway] RECOVERY: Zone D is online again
+08:36.787	ID:1	[INFO: AgriGateway] RX: ID=5 Zone=D Moisture=65% Seq=16
+08:36.787	ID:1	[INFO: AgriGateway] STATUS: Zone D - MOISTURE SUFFICIENT
+09:00.252	ID:2	[INFO: AgriSensor] SAMPLE: ID=2 Zone=A Moisture=18% Seq=17
+09:00.252	ID:2	[INFO: AgriSensor] TX: 2,17,18
+09:00.259	ID:1	[INFO: AgriGateway] RX: ID=2 Zone=A Moisture=18% Seq=17
+09:00.259	ID:1	[INFO: AgriGateway] ALERT: Zone A - IRRIGATION REQUIRED
+09:02.915	ID:3	[INFO: AgriSensor] SAMPLE: ID=3 Zone=B Moisture=45% Seq=17
+09:02.915	ID:3	[INFO: AgriSensor] TX: 3,17,45
+09:02.960	ID:1	[INFO: AgriGateway] RX: ID=3 Zone=B Moisture=45% Seq=17
+09:02.960	ID:1	[INFO: AgriGateway] STATUS: Zone B - MOISTURE SUFFICIENT
+09:04.364	ID:4	[INFO: AgriSensor] SAMPLE: ID=4 Zone=C Moisture=24% Seq=17
+09:04.364	ID:4	[INFO: AgriSensor] TX: 4,17,24
+09:04.409	ID:1	[INFO: AgriGateway] RX: ID=4 Zone=C Moisture=24% Seq=17
+09:04.409	ID:1	[INFO: AgriGateway] ALERT: Zone C - IRRIGATION REQUIRED
+09:06.718	ID:5	[INFO: AgriSensor] SAMPLE: ID=5 Zone=D Moisture=65% Seq=17
+09:06.718	ID:5	[INFO: AgriSensor] TX: 5,17,65
+09:06.756	ID:1	[INFO: AgriGateway] RX: ID=5 Zone=D Moisture=65% Seq=17
+09:06.756	ID:1	[INFO: AgriGateway] STATUS: Zone D - MOISTURE SUFFICIENT

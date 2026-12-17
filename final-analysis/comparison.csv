@@ -1,0 +1,5 @@
+Experiment,Window start,Window end,Log coverage,Generated,Skipped,Transmitted,Received,Lost,PDR (%),Packet loss (%),Sample delivery (%),Average latency (ms),Minimum latency (ms),Maximum latency (ms),Decisions observed,Correct decisions,Decision accuracy (%),Decision coverage (%)
+Experiment 1,01:00,06:00,OK,40,0,40,40,0,100.0,0.0,100.0,24.25,5,45,40,40,100.0,100.0
+Experiment 2,01:00,06:00,CHECK,40,0,40,40,0,100.0,0.0,100.0,24.25,5,45,40,40,100.0,100.0
+Experiment 3,01:00,08:55,OK,64,13,51,49,2,96.08,3.92,76.56,25.69,5,70,49,49,100.0,100.0
+Experiment 4,24:28:30,24:35:30,OK,48,0,48,47,1,97.92,2.08,97.92,28.11,5,61,47,47,100.0,100.0
